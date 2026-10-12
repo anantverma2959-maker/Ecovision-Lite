@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "datasets": [
+    {
+      "id": "sim_city_2025",
+      "name": "City Monitor — Simulated 2025 (fictional)",
+      "kind": "simulated",
+      "file": "simulated/city_monitor_simulated.csv",
+      "description": "Fictional generated daily readings for two locations, Jan-Jun 2025. NOT real environmental measurements."
+    },
+    {
+      "id": "sim_lakeside_2025",
+      "name": "Lakeside Monitor — Simulated 2025 (fictional)",
+      "kind": "simulated",
+      "file": "simulated/lakeside_monitor_simulated.csv",
+      "description": "Fictional generated daily readings for one location, Jan-Jun 2025. NOT real environmental measurements."
+    }
+  ]
+}

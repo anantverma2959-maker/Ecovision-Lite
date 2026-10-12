@@ -1,0 +1,11 @@
+# EcoVision Lite — backend dependencies
+flask>=3.0
+pandas>=2.0
+
+# Test suite
+pytest>=8.0
+
+# Optional: only needed to render the animated explanatory visualizations.
+# The API and all regular endpoints work without it.
+#   pip install manim
+# See docs/API_CONTRACT.md ("Manim animations") for render instructions.
